@@ -72,6 +72,19 @@ Listings are rendered by `_paper.ejs`, `_course.ejs`, `_resource.ejs`, sorted by
 - **A resource** — new `.qmd` in `resources/`; it becomes both a listing entry and its own page.
 - **The sidebar** — `_profile-sidebar.qmd`, once, applies to all five pages.
 
+### Paper status conventions
+
+The site follows public professional norms, which are deliberately sparser than Steve's internal tenure documents (T&P CV, personal statement). Don't copy statuses over from those; strip them to this:
+
+- **Revise and resubmit:** `status: "Revise and resubmit"` plus `journal_name`. Never add the round ("2nd round") or "resubmitted".
+- **Under review or submitted:** no status at all. Never "Under review", and never name the journal.
+- **Not yet submitted:** no status.
+- **Published:** `venue` gives journal, volume(issue), month year, e.g. `"*Review of Economic Studies*, 92(5), September 2025"`. No page numbers.
+
+The same rules apply to the public CV (`files/cv.pdf`, built from `mello_cv.tex` short mode in the Dartmouth Dropbox `cv/` folder). A difference from the tenure documents is expected, not an inconsistency.
+
+Updated drafts are copied over the existing file in `files/` under its existing name, so the `pdf:` field and old links keep working.
+
 ## Gotchas, all of which have bitten at least once
 
 **The root font size is 17.6px, not 16px.** `fontsize: 1.1em` in `_quarto.yml` sets it. Every `rem` is therefore 10% larger than the usual assumption — `1.5rem` is 26.4px. Several wrong diagnoses came from forgetting this.
