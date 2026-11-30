@@ -1,5 +1,5 @@
 ---
-title: "The big economic consequences of small shocks: Evidence from car repairs"
+title: "The big economic consequences of small financial shocks: Evidence from minor car crashes"
 weight: 5
 authors:
   - name: "Andrew Barr"
