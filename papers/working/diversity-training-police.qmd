@@ -8,8 +8,8 @@ authors:
     url: "https://econ.uconn.edu/ross/"
   - name: "Yuling Han"
     url: ""
-status: "Revise and resubmit"
-statusType: "revision"
+status: "Conditionally accepted"
+statusType: "accepted"
 pdf: "training.pdf"
 nber: ""
 abstract: |
