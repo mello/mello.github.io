@@ -77,6 +77,7 @@ Listings are rendered by `_paper.ejs`, `_course.ejs`, `_resource.ejs`, sorted by
 The site follows public professional norms, which are deliberately sparser than Steve's internal tenure documents (T&P CV, personal statement). Don't copy statuses over from those; strip them to this:
 
 - **Revise and resubmit:** `status: "Revise and resubmit"` plus `journal_name`. Never add the round ("2nd round") or "resubmitted".
+- **Conditionally accepted:** `status: "Conditionally accepted"` plus `journal_name`; the paper stays in `papers/working/` until it is forthcoming.
 - **Under review or submitted:** no status at all. Never "Under review", and never name the journal.
 - **Not yet submitted:** no status.
 - **Published:** `venue` gives journal, volume(issue), month year, e.g. `"*Review of Economic Studies*, 92(5), September 2025"`. No page numbers.
